@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <TargetFramework>net9.0</TargetFramework>
@@ -16,10 +16,7 @@
 
   <ItemGroup>
     <Using Include="Xunit" />
+    <ProjectReference Include="../DevOpsFinal.Web/DevOpsFinal.Web.csproj" />
   </ItemGroup>
 
 </Project>
-
-<ItemGroup>
-  <ProjectReference Include="../DevOpsFinal.Web/DevOpsFinal.Web.csproj" />
-</ItemGroup>
