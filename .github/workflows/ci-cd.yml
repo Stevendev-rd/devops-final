@@ -21,10 +21,10 @@ jobs:
           dotnet-version: '9.0.x'
 
       - name: Restaurar dependencias
-        run: dotnet restore
+        run: dotnet restore DevOpsFinal.Tests/DevOpsFinal.Tests.csproj
 
       - name: Ejecutar pruebas unitarias
-        run: dotnet test --configuration Release --no-restore
+        run: dotnet test DevOpsFinal.Tests/DevOpsFinal.Tests.csproj --configuration Release --no-restore
 
       - name: Iniciar sesión en Docker Hub
         env:
