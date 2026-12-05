@@ -36,3 +36,8 @@ jobs:
         run: |
           docker build -t devstevenf/devops-final:latest ./DevOpsFinal.Web
           docker push devstevenf/devops-final:latest
+
+      - name: Desplegar en Render
+        env:
+          RENDER_DEPLOY_HOOK: ${{ secrets.RENDER_DEPLOY_HOOK }}
+        run: curl --fail --silent --show-error --request POST "$RENDER_DEPLOY_HOOK"
